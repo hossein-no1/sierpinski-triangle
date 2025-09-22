@@ -62,7 +62,7 @@ fun Triangle(
                 y = (lastDot.offset.y + lastDot.vertex.y) / 2f
             )
 
-            delay(100)
+            delay(50)
             dotList.add(Dot(offset = newDot, vertex = randomVertex))
 
         }
