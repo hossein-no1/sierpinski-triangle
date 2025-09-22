@@ -10,6 +10,6 @@ This project was created with the goal of practicing and better learning Canvas 
 
 ![App Screenshot](screenshot/photo.png)
 
-https://github.com/user-attachments/assets/your-video-id-here
+![Demo GIF](screenshot/video.gif)
 
 *Tap anywhere on the screen to start generating the Sierpinski Triangle pattern*
